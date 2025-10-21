@@ -1,0 +1,11 @@
+{
+  "resolveJsonModule": true,
+  "compilerOptions": {
+    "jsx": "react-jsx"
+  },
+  "files": [],
+  "references": [
+    { "path": "./tsconfig.app.json" },
+    { "path": "./tsconfig.node.json" }
+  ]
+}
